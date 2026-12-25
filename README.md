@@ -4,7 +4,7 @@
 
 **Des garages configurables en jeu pour Nova-Life.**
 
-[**Télécharger ThimGaragePublic.dll**](https://github.com/ThimDev/Thim-Garage-Public/releases/latest/download/ThimGaragePublic.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/8DG7AsMDC)
+[**Télécharger ThimGaragePublic.dll**](https://github.com/ThimDev/Thim-Garage-Public/releases/latest/download/ThimGaragePublic.dll) &nbsp;·&nbsp; [Installation](INSTALLATION.md) &nbsp;·&nbsp; [Support](https://discord.gg/4T2pZX9kYu)
 
 </div>
 
